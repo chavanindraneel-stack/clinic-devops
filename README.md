@@ -1,2 +1,2 @@
 # Clinic Booking Tracker
-A practice Salesforce app for a made-up clinic to manage patient bookings.
+A practice Salesforce app for a made-up clinic to manage patient bookings and reminders.
