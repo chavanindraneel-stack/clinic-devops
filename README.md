@@ -4,4 +4,4 @@ A practice Salesforce app for a made-up clinic to manage patient bookings and re
 Patients can book and cancel online.
 
 
-Patients receive a booking confirmation by email.
+Patients receive a booking confirmation by email or SMS.
